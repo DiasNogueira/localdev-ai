@@ -1,0 +1,21 @@
+# Configuração local de cada aparelho (IP, chave) — nunca versionar
+localdev.config.json
+
+# Logs e backups gerados pelo agente/servidor
+localdev-servidor.log
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Modelos e binários (ficam no celular, fora do repo)
+*.gguf
+llama-server
+build/
+
+# Sistema/editor
+.DS_Store
+.vscode/
